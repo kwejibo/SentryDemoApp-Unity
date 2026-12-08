@@ -73,3 +73,6 @@ Data/**/~$*
 # GvhProject
 Client/[Pp]roject[Ss]ettings/Gvh*
 
+# Sentry CLI Options (contains secret Auth Token)
+Client/Assets/Plugins/Sentry/SentryCliOptions.asset
+Client/Assets/Plugins/Sentry/SentryCliOptions.asset.meta
